@@ -1,1 +1,1 @@
-[android-app://com.cupshe.cupshe/cupshe/cupshe.com/product?skc=AC11484R&source=google](android-app://com.cupshe.cupshe/cupshe/cupshe.com/product?skc=AC11484R&source=google)
+[test](android-app://com.cupshe.cupshe/cupshe/cupshe.com/product?skc=AC11484R&source=google)
